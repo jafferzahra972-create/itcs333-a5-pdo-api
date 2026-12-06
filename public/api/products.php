@@ -1,4 +1,3 @@
-
 <?php
 declare(strict_types=1);
 
@@ -191,3 +190,4 @@ switch ($method) {
         header('Allow: GET, POST, PUT, DELETE');
         respond(405, ['error' => 'method not allowed']);
 }
+
